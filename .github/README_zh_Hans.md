@@ -14,7 +14,7 @@
 
 ## 为 Dify 复制应用 API Key
 
-打开 [Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=producerdify_readme_api_key)，登录后打开**通用应用**，点击 **API KEY** 右侧的复制按钮。确认密钥有权访问 **Producer**。如需为 Dify 单独设置用量或接口限制，可在**管理密钥**中设置。授权验证/查询需允许 `/producer/tasks`；生成媒体另需相应服务API权限并可能计费。
+打开 [Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=producerdify_readme_api_key)，登录后找到**通用应用**。如果卡片上没有 Key，先点击 **创建 API Key**，再点击 **API KEY** 右侧的复制按钮。确认密钥有权访问 **Producer**。如需为 Dify 单独设置用量或接口限制，可在**管理密钥**中设置。授权验证/查询需允许 `/producer/tasks`；生成媒体另需相应服务API权限并可能计费。
 
 ![Applications复制/管理密钥真实旧图，北京时间2026年10月9日](../_assets/tutorial/get-api-key-en.png)
 

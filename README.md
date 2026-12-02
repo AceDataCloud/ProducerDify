@@ -12,7 +12,7 @@ Use the Ace Data Cloud Producer APIs in Dify workflows. Maintained by Ace Data C
 
 ### Copy your application API key for Dify
 
-Open [Applications](https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen&utm_content=producerdify_readme_api_key), register/sign in if needed, and open **General Application**. Copy the application key beside **API KEY** and check its access to **Producer**. To set separate limits for Dify, use **Manage Keys**. Use an application key for these tools. For validation/retrieval, permit `/producer/tasks`; generating media needs the explicitly selected service APIs and may be charged.
+Open [Applications](https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen&utm_content=producerdify_readme_api_key), register/sign in if needed, and find **General Application**. If the card shows no key, select **Create API Key** first. Copy the application key beside **API KEY** and check its access to **Producer**. To set separate limits for Dify, use **Manage Keys**. Use an application key for these tools. For validation/retrieval, permit `/producer/tasks`; generating media needs the explicitly selected service APIs and may be charged.
 
 ![Applications copy and key-management guide, October9 2026 UTC+8](_assets/tutorial/get-api-key-en.png)
 
