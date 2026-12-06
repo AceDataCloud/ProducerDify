@@ -2,25 +2,23 @@
 
 # Producer for Dify
 
-> **Candidate source — November 8, 2026:** Not published to Dify Marketplace. Merging reviewed source into `main` does not release a usable generation service. Current real Dify primary-generation success, decodable media and reconciled usage remain unverified; the October8 service failures are preserved in [historical evidence](../tests/e2e-blocked.json). The November8 tests use mocked transport and do not prove live recovery. No stable tag, formal package or Marketplace submission is authorized by this source merge.
-
 Use the Ace Data Cloud Producer APIs in Dify workflows. Maintained by Ace Data Cloud. The plugin is free; API calls require your own authorized account and use the current service pricing.
 
 ## Setup
 
-1. Activate the service at [Ace Data Cloud](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=producerdify_readme_api_key), check [current pricing](https://platform.acedata.cloud/models?utm_source=github), and create an API token with the required service access.
-2. Install from the official Dify Marketplace once the submission is approved and published. During review, use Dify's documented package/debug installation in a test workspace. A GitHub PR does not establish Marketplace availability or default installation.
+1. Activate the service at [Ace Data Cloud](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen), check [current pricing](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen), and create an API token with the required service access.
+2. Install the Producer tools from [Ace Media and Tools](https://marketplace.dify.ai/plugin/acedatacloud/ace_media) on Dify Marketplace. For the independent plugin, download an author package from [GitHub Releases](https://github.com/AceDataCloud/ProducerDify/releases) and use **Plugins → Install → Local Package** in a test workspace.
 3. In Dify's **Plugins / Tools** page, authorize this provider with **Bearer Token** (`acedata_bearer_token`). Do not include credentials in prompts or exported workflows. Credential validation never generates media. Authorization performs a read-only task query.
 
 ### Copy your application API key for Dify
 
-Open [Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=producerdify_readme_api_key), register/sign in if needed, and find **General Application**. If the card shows no key, select **Create API Key** first. Copy the application key beside **API KEY** and check its access to **Producer**. To set separate limits for Dify, use **Manage Keys**. Use an application key for these tools. For validation/retrieval, permit `/producer/tasks`; generating media needs the explicitly selected service APIs and may be charged.
+Open [Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen), register/sign in if needed, and find **General Application**. If the card shows no key, select **Create API Key** first. Copy the application key beside **API KEY** and check its access to **Producer**. To set separate limits for Dify, use **Manage Keys**. Use an application key for these tools. For validation/retrieval, permit `/producer/tasks`; generating media needs the explicitly selected service APIs and may be charged.
 
 ![Applications copy and key-management guide, October9 2026 UTC+8](../_assets/tutorial/get-api-key-en.png)
 
 ![Applications Create dialog guide, October9 2026 UTC+8](../_assets/tutorial/create-api-key-en.png)
 
-These are reused real Applications screenshots, with account/token data masked, not Producer plugin screenshots. The depicted Create dialog was cancelled; this review did not create a dedicated Token, run a new generation or prove the candidate's live recovery. [Screenshot provenance](../_assets/tutorial/key-screenshots-provenance.json) preserves the UTC capture date. Paste only the Token into the native secret credential field, without `Bearer `, and keep it out of prompts and exported workflows. A green credential check proves access only, not generation availability.
+Paste the raw key into the Dify credential field. Keep it out of prompts and exported workflows.
 
 ## Tools
 
@@ -48,7 +46,7 @@ A submission can return `status=pending` with `task_id`. Save that ID, then use 
 
 The table maps service operations to Dify tools. Different MCP helper functions may use the same action selector or structured JSON input.
 
-Task/query calls retry transport failures at most twice. Generation has one attempt and a 10-second connect / 60-second read timeout. After a timeout, inspect [request history](https://platform.acedata.cloud/console/usages?utm_source=github) before resubmitting; the accepted task may still be running. Delete/archive operations require `confirm=true`.
+Task/query calls retry transport failures at most twice. Generation has one attempt and a 10-second connect / 60-second read timeout. After a timeout, inspect [request history](https://platform.acedata.cloud/console/usages?utm_source=github&utm_medium=referral&utm_campaign=evergreen) before resubmitting; the accepted task may still be running. Delete/archive operations require `confirm=true`.
 
 ## Branding and privacy
 

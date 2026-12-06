@@ -2,25 +2,23 @@
 
 # Producer Dify 插件
 
-> **候选源码（2026-11-08）：** 尚未发布到Dify Marketplace。经审查合入`main`仅表示候选源码完成，不表示生成服务已可用或正式发布。当前真实Dify主生成成功、媒体解码和用量核对仍未验证；10月8日服务失败保留在[历史证据](../tests/e2e-blocked.json)。11月8日测试使用mock传输，不证明服务恢复。源码合并不放行稳定tag、正式包或市场投稿。
-
 在 Dify 中使用 Ace Data Cloud 的 Producer API。插件免费，API 需要自己的账号和服务权限，并按当前价格扣费。
 
 ## 安装与授权
 
-1. 在 [Ace Data Cloud](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=producerdify_readme_api_key) 开通服务并创建 API Token；使用前核对[当前模型与价格](https://platform.acedata.cloud/models?utm_source=github)。
-2. 官方审核并上架后，可从 Dify Marketplace 安装。审核期间可以在测试环境使用 Dify 官方的包安装或远程调试流程。PR 已提交不表示市场已发布，也不表示默认预装。
+1. 在 [Ace Data Cloud](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen) 开通服务并创建 API Token；使用前核对[当前模型与价格](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen)。
+2. 市场安装请选择 [Ace Media and Tools](https://marketplace.dify.ai/plugin/acedatacloud/ace_media) 中的 Producer 工具。要试用独立插件，可从 [GitHub Releases](https://github.com/AceDataCloud/ProducerDify/releases)下载作者包，通过 **Plugins → Install → Local Package** 安装到测试工作区。
 3. 在 Dify 的插件或工具页填写 Bearer Token（`acedata_bearer_token`）。凭据检查不会生成内容。授权使用只读任务查询。
 
 ## 为 Dify 复制应用 API Key
 
-打开 [Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=producerdify_readme_api_key)，登录后找到**通用应用**。如果卡片上没有 Key，先点击 **创建 API Key**，再点击 **API KEY** 右侧的复制按钮。确认密钥有权访问 **Producer**。如需为 Dify 单独设置用量或接口限制，可在**管理密钥**中设置。授权验证/查询需允许 `/producer/tasks`；生成媒体另需相应服务API权限并可能计费。
+打开 [Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen)，登录后找到**通用应用**。如果卡片上没有 Key，先点击 **创建 API Key**，再点击 **API KEY** 右侧的复制按钮。确认密钥有权访问 **Producer**。如需为 Dify 单独设置用量或接口限制，可在**管理密钥**中设置。授权验证/查询需允许 `/producer/tasks`；生成媒体另需相应服务API权限并可能计费。
 
 ![Applications复制/管理密钥真实旧图，北京时间2026年10月9日](../_assets/tutorial/get-api-key-en.png)
 
 ![Applications创建对话框真实旧图，北京时间2026年10月9日](../_assets/tutorial/create-api-key-en.png)
 
-这些是复用的Applications实拍，账户/Token已遮挡，不是Producer候选插件的成功UI。原图创建窗口已取消；本轮未新建专用Token、未运行新生成，也不证明主服务恢复。[截图来源](../_assets/tutorial/key-screenshots-provenance.json)保留原UTC时间。把Token本身粘贴到Dify原生保密凭据字段，不加Bearer，不放进提示词或导出工作流。凭据验证成功只证明访问权限，不等于生成服务可用。
+将原始密钥粘贴到 Dify 的凭据字段，不加 Bearer，不放进提示词或导出的工作流。
 
 ## 工具与工作流
 
