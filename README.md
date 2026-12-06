@@ -1,5 +1,7 @@
 # Producer for Dify
 
+> **Archived standalone plugin.** For new workflows, use the Producer tools in [Ace Media and Tools](https://marketplace.dify.ai/plugin/acedatacloud/ace_media). Existing workflows can keep their current installation. The standalone [v0.0.4 package](https://github.com/AceDataCloud/ProducerDify/releases/tag/v0.0.4) remains available for workspaces that allow local installation. Export a copy of each workflow and check its inputs and outputs before switching providers.
+
 Use the Ace Data Cloud Producer APIs in Dify workflows. Maintained by Ace Data Cloud. The plugin is free; API calls require your own authorized account and use the current service pricing.
 
 ## Setup

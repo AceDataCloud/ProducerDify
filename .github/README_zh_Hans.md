@@ -2,6 +2,8 @@
 
 # Producer Dify 插件
 
+> **独立插件已归档。** 新工作流请使用 [Ace Media and Tools](https://marketplace.dify.ai/plugin/acedatacloud/ace_media) 中的 Producer 工具。已有工作流可继续使用当前安装的版本。允许本地安装的工作区仍可下载[独立版 v0.0.4](https://github.com/AceDataCloud/ProducerDify/releases/tag/v0.0.4)。更换工具供应商前，请导出工作流副本并核对输入和输出。
+
 在 Dify 中使用 Ace Data Cloud 的 Producer API。插件免费，API 需要自己的账号和服务权限，并按当前价格扣费。
 
 ## 安装与授权
